@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>pshpsh</title>
+    <style>
+        body {
+            background: #f0f0f0;
+            font-family: monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        pre {
+            font-size: 18px;
+            white-space: pre;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<pre>
+    ______       ______      
+   |      |     |            |     |     
+   |      |     |            |     |
+   |______|     |______      |_____|
+   |                   |     |     |
+   |                   |     |     |
+   |            _______|     |     |
+</pre>
+</body>
+</html>
